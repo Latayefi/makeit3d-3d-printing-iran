@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://latayefi.github.io/makeit3d-3d-printing-birjand/sitemap.xml

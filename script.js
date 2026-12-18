@@ -182,7 +182,7 @@
   currentYear && (currentYear.textContent = String(new Date().getFullYear()));
 
   // The canonical is explicitly configured for the published GitHub Pages URL.
-  const canonicalUrl = 'https://latayefi.github.io/makeit3d-3d-printing-birjand/';
+  const canonicalUrl = 'https://latayefi.github.io/makeit3d-3d-printing-iran/';
   const canonical = document.querySelector('link[rel="canonical"]');
   if (canonical) canonical.href = canonicalUrl;
   const ogUrl = document.querySelector('meta[property="og:url"]');

@@ -1,0 +1,26 @@
+راهنمای جایگزینی فایل‌های سایت MAKEIT3D
+
+مخزن: https://github.com/Latayefi/makeit3d-3d-printing-iran
+آدرس وب‌سایت پس از فعال بودن GitHub Pages:
+https://latayefi.github.io/makeit3d-3d-printing-iran/
+
+این بسته عمداً پوشه assets ندارد. تمام فایل‌ها باید مستقیماً در ریشه مخزن قرار بگیرند.
+
+۱) ZIP را Extract All کنید.
+۲) وارد پوشه استخراج‌شده شوید.
+۳) همه فایل‌های داخل آن را انتخاب کنید (خود پوشه را انتخاب نکنید).
+۴) در مخزن GitHub در صفحه اصلی، Add file > Upload files را بزنید.
+۵) همه فایل‌ها را در صفحه Upload بکشید؛ فایل‌های هم‌نام نسخه قبلی را جایگزین کنید.
+۶) پایین صفحه Commit changes را ثبت کنید.
+۷) وارد Settings > Pages شوید و بررسی کنید:
+   Source: Deploy from a branch
+   Branch: main
+   Folder: /(root)
+۸) منتظر پایان Deploy بمانید. سپس آدرس GitHub Pages بالا را باز کنید و Ctrl+F5 بزنید.
+
+حتماً این سه تصویر را در فهرست آپلود ببینید:
+- makeit3d-logo.jpg
+- hero-printer.webp
+- social-preview.jpg
+
+نکته فرم: این پروژه استاتیک است. متن درخواست را برای تلگرام/ایمیل آماده می‌کند؛ فایل‌های انتخابی باید به‌صورت دستی در پیام پیوست شوند و جایی در سرور ذخیره نمی‌شوند.
